@@ -76,7 +76,7 @@ ORDER BY Count(CustomerID) DESC;
 ```
 3. 많은 돈을 지출한 순으로 고객 리스트를 구해주세요.
 ```
-SELECT CustomerID, SUM(ProductID * Quantity) as TotalCost
+SELECT CustomerID, SUM(Price * Quantity) as TotalCost
 FROM (
   SELECT *
   FROM (
